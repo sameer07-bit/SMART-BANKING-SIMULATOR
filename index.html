@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Banking Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Smart Banking Simulator</h2>
+
+<div class="container">
+
+    <!-- CREATE ACCOUNT -->
+    <h3>Create Account</h3>
+    <input type="text" id="name" placeholder="Name">
+    <input type="number" id="balance" placeholder="Initial Balance">
+    <button onclick="createAccount()">Create Account</button>
+
+    <!-- DEPOSIT -->
+    <h3>Deposit</h3>
+    <input type="number" id="depAcc" placeholder="Account Number">
+    <input type="number" id="depAmt" placeholder="Amount">
+    <button onclick="deposit()">Deposit</button>
+
+    <!-- WITHDRAW -->
+    <h3>Withdraw</h3>
+    <input type="number" id="withAcc" placeholder="Account Number">
+    <input type="number" id="withAmt" placeholder="Amount">
+    <button onclick="withdraw()">Withdraw</button>
+
+    <!-- TRANSFER -->
+    <h3>Transfer</h3>
+    <input type="number" id="fromAcc" placeholder="From Account">
+    <input type="number" id="toAcc" placeholder="To Account">
+    <input type="number" id="transAmt" placeholder="Amount">
+    <button onclick="transfer()">Transfer</button>
+
+    <!-- LOAN EMI -->
+    <h3>Loan EMI</h3>
+    <input type="number" id="p" placeholder="Principal">
+    <input type="number" id="r" placeholder="Rate (%)">
+    <input type="number" id="t" placeholder="Time (years)">
+    <button onclick="calculateEMI()">Calculate EMI</button>
+
+    <!-- OUTPUT -->
+    <h3>Output</h3>
+    <p id="output"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
